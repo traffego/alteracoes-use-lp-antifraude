@@ -194,17 +194,9 @@
                                 <span>Site USE (Serviço <span id="use-service-num">2</span>):</span>
                                 <span id="use-service-price">R$ 350</span>
                             </div>
-                            <div class="calc-row">
-                                <span>50% Sinal (Início):</span>
-                                <span id="detail-signal" style="color: var(--foreground)">R$ 300</span>
-                            </div>
-                            <div class="calc-row">
-                                <span>50% Entrega (Final):</span>
-                                <span id="detail-delivery" style="color: var(--foreground)">R$ 300</span>
-                            </div>
                             <div class="calc-row" style="border-top: 1px dashed var(--border); padding-top: 0.5rem; margin-top: 0.5rem; display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem;">
                                 <span class="text-muted" style="font-size: 0.7rem; font-weight: 500; text-transform: uppercase;">Forma de Pagamento:</span>
-                                <span style="font-size: 0.8rem; font-weight: 600;">50% Sinal no início / 50% na entrega</span>
+                                <span style="font-size: 0.8rem; font-weight: 600;">Condições a combinar</span>
                             </div>
                         </div>
                     </div>
@@ -222,7 +214,7 @@
             <div class="cond-list">
                 <div class="cond-item">
                     <h4>Forma de Pagamento</h4>
-                    <p>Faturamento estruturado com 50% de sinal no início do projeto e 50% na homologação/publicação final.</p>
+                    <p>Faturamento e condições de pagamento a serem alinhadas diretamente com o cliente.</p>
                 </div>
                 <div class="cond-item">
                     <h4>Garantia de Suporte</h4>
@@ -267,8 +259,6 @@
         const comboBadge = document.getElementById('combo-badge');
         const useServiceNum = document.getElementById('use-service-num');
         const useServicePrice = document.getElementById('use-service-price');
-        const detailSignal = document.getElementById('detail-signal');
-        const detailDelivery = document.getElementById('detail-delivery');
 
         let selectedOption = 'Opção A (Serviços 1 e 2 - R$ 600)';
 
@@ -278,16 +268,12 @@
                 comboBadge.textContent = 'Opção Selecionada: Opção A';
                 useServiceNum.textContent = '2 (Reformulação + Nova Página)';
                 useServicePrice.textContent = 'R$ 350';
-                detailSignal.textContent = 'R$ 300';
-                detailDelivery.textContent = 'R$ 300';
                 selectedOption = 'Opção A (Serviços 1 e 2 - R$ 600)';
             } else if (comboB.checked) {
                 totalDisplay.textContent = 'R$ 500';
                 comboBadge.textContent = 'Opção Selecionada: Opção B';
                 useServiceNum.textContent = '3 (Apenas Nova Página)';
                 useServicePrice.textContent = 'R$ 250';
-                detailSignal.textContent = 'R$ 250';
-                detailDelivery.textContent = 'R$ 250';
                 selectedOption = 'Opção B (Serviços 1 e 3 - R$ 500)';
             }
         }
